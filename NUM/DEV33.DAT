@@ -1,0 +1,51 @@
+DEV33.DAT = MSO68B TCPIP=33  Shot Date:  Thu, 10/23/2025 at  4:25 PM
+---
+8, # of trace(s) in the binary file DEV33.NUM
+  Trace 1
+      1250, # of points in array
+   3.200000E-009, XINCR
+  -2.001923E-006, XZERO
+   1.562500E-005, YMULT
+   0.000000E+000, YZERO
+  Trace 2
+      1250, # of points in array
+   3.200000E-009, XINCR
+  -2.001923E-006, XZERO
+   1.562500E-005, YMULT
+   0.000000E+000, YZERO
+  Trace 3
+      1250, # of points in array
+   3.200000E-009, XINCR
+  -2.001923E-006, XZERO
+   1.562500E-005, YMULT
+   0.000000E+000, YZERO
+  Trace 4
+      1250, # of points in array
+   3.200000E-009, XINCR
+  -2.001923E-006, XZERO
+   1.562500E-005, YMULT
+   0.000000E+000, YZERO
+  Trace 5
+      1250, # of points in array
+   3.200000E-009, XINCR
+  -2.001923E-006, XZERO
+   1.562500E-005, YMULT
+   0.000000E+000, YZERO
+  Trace 6
+      1250, # of points in array
+   3.200000E-009, XINCR
+  -2.001923E-006, XZERO
+   1.562500E-005, YMULT
+   0.000000E+000, YZERO
+  Trace 7
+      1250, # of points in array
+   3.200000E-009, XINCR
+  -2.001923E-006, XZERO
+   1.562500E-005, YMULT
+   0.000000E+000, YZERO
+  Trace 8
+      1250, # of points in array
+   3.200000E-009, XINCR
+  -2.001923E-006, XZERO
+   1.562500E-005, YMULT
+   0.000000E+000, YZERO
